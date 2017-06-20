@@ -1,1 +1,1 @@
-Welcome to the SmartThings_KabutoAlarmPanel wiki!
+Kabuto is an open hardware alarm panel that's built from NodeMCU.
